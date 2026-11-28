@@ -274,3 +274,11 @@
 {"from":"game-000087","type":"CONTRASTS_WITH","to":"game-000034","evidence_urls":["https://en.wikipedia.org/wiki/Undertale"],"note":"道德机制两极：MERCY 可选 vs 规则刚性无豁免"}
 {"from":"game-000089","type":"SUPPORTED_BY","to":"theory-000002","evidence_urls":[]}
 {"from":"hypothesis-000038","type":"COMBINES_WITH","to":"mechanic-000093","evidence_urls":[]}
+{"from":"game-000084","type":"USES_MECHANIC","to":"mechanic-000088","evidence_urls":["https://en.wikipedia.org/wiki/Portal_2"]}
+{"from":"game-000085","type":"USES_MECHANIC","to":"mechanic-000089","evidence_urls":["https://en.wikipedia.org/wiki/Opus_Magnum"]}
+{"from":"game-000086","type":"USES_MECHANIC","to":"mechanic-000090","evidence_urls":["https://en.wikipedia.org/wiki/The_Room_(video_game)"]}
+{"from":"game-000094","type":"USES_MECHANIC","to":"mechanic-000096","evidence_urls":["https://en.wikipedia.org/wiki/Shenzhen_I/O"]}
+{"from":"game-000093","type":"USES_MECHANIC","to":"mechanic-000097","evidence_urls":["https://en.wikipedia.org/wiki/Exapunks"]}
+{"from":"game-000084","type":"EVOLVES_FROM","to":"game-000029","evidence_urls":["https://en.wikipedia.org/wiki/Portal_2"]}
+{"from":"game-000085","type":"EVOLVES_FROM","to":"game-000052","evidence_urls":["https://en.wikipedia.org/wiki/Opus_Magnum"]}
+{"from":"hypothesis-000036","type":"COMBINES_WITH","to":"mechanic-000089","evidence_urls":[]}

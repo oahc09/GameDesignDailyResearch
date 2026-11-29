@@ -282,3 +282,11 @@
 {"from":"game-000084","type":"EVOLVES_FROM","to":"game-000029","evidence_urls":["https://en.wikipedia.org/wiki/Portal_2"]}
 {"from":"game-000085","type":"EVOLVES_FROM","to":"game-000052","evidence_urls":["https://en.wikipedia.org/wiki/Opus_Magnum"]}
 {"from":"hypothesis-000036","type":"COMBINES_WITH","to":"mechanic-000089","evidence_urls":[]}
+{"from":"game-000096","type":"USES_MECHANIC","to":"mechanic-000098","evidence_urls":["https://en.wikipedia.org/wiki/PaRappa_the_Rapper"]}
+{"from":"game-000097","type":"USES_MECHANIC","to":"mechanic-000099","evidence_urls":["https://en.wikipedia.org/wiki/Firewatch"]}
+{"from":"game-000098","type":"USES_MECHANIC","to":"mechanic-000100","evidence_urls":["https://en.wikipedia.org/wiki/WarioWare,_Inc."]}
+{"from":"game-000096","type":"EXEMPLIFIES_PATTERN","to":"pattern-000033","evidence_urls":["https://en.wikipedia.org/wiki/PaRappa_the_Rapper"]}
+{"from":"game-000096","type":"SUPPORTED_BY","to":"theory-000002","evidence_urls":[]}
+{"from":"hypothesis-000039","type":"COMBINES_WITH","to":"mechanic-000098","evidence_urls":[]}
+{"from":"hypothesis-000040","type":"COMBINES_WITH","to":"mechanic-000099","evidence_urls":[]}
+{"from":"hypothesis-000040","type":"COMBINES_WITH","to":"game-000059","evidence_urls":[]}

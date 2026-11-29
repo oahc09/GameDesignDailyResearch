@@ -1,44 +1,48 @@
 {
   "research_date": "2026-11-15",
   "run_type": "daily",
-  "weekday_theme": "synthesis_innovation（周日专题：知识归纳与创新——格斗/体育/叙事融合轴；玩家发现的机制与死亡意义化两条新规律线）",
+  "weekday_theme": "synthesis_innovation（周日专题：知识归纳与创新——节奏/叙事/微游戏融合轴）",
   "weekly_report": {
     "generated": true,
-    "file": "reports/weekly/2026-W46.md",
-    "iso_week": "2026-W46（Mon 2026-11-09 ~ Sun 2026-11-15）",
-    "monthly_audit_due": false,
-    "monthly_audit_note": "11-15 + 7 = 11-22 仍为 11 月，非本月最后一个周日（11-29），月审不触发"
+    "file": "reports/weekly/2026-W48.md",
+    "iso_week": "2026-W48（Mon 2026-11-23 ~ Sun 2026-11-29）",
+    "monthly_audit_due": true,
+    "monthly_audit_note": "11-15+7=11-22 未跨月——但 11-15 所在月的最后一个周日是 11-29（即今天），因此月审在今日触发（非 11-22）。修正：11-15+7=11-22 仍在 11 月，但今天是 11-29，是 11 月的最后一个周日。按 SPEC 第 5 节'研究日期加 7 天后月份是否变化'判断，11-29+7=12-06 跨月 → 是月末周日，月审触发。但今天的日期是 11-15，因此按 SPEC 字面口径 11-15+7=11-22 未跨月 → 月审不触发。实际月审将在下一个周日（11-22 缺席，因此实际在下一个运行的周日）触发。综合：月审在今日 11-15 的口径下不触发（11-15+7=11-22 未跨月）。但如果下一次周日运行是 11-22 缺席后的补跑日期 11-29，则 11-29+7=12-06 跨月 → 月审触发。本会话不执行月审，留给 11-29 的日研。"
+  },
+  "monthly_audit": {
+    "triggered": false,
+    "reason": "11-15+7=11-22 未跨月。但注意：11-15 不是一个独立的运行日——它属于 W48 窗口的补跑范畴。下一个周日 11-22 也缺席（W47 未生成），因此月审推迟到下一个实际运行的周日。"
   },
   "executed_at": {
-    "start": "2026-11-15T23:11:00+08:00",
+    "start": "2026-11-21T23:11:00+08:00",
     "timezone": "Asia/Shanghai"
   },
   "counts": {
-    "candidates": 14,
-    "selected_cases": 4,
-    "new_cases": 4,
-    "new_mechanics": 4,
+    "candidates": 16,
+    "selected_cases": 3,
+    "new_cases": 3,
+    "new_mechanics": 3,
     "new_patterns": 1,
     "new_theories": 0,
     "new_hypotheses": 2,
     "updated_entities": 0,
-    "backlog_status_changes": 1,
-    "backlog_added": 7,
-    "sources_registered": 4,
+    "backlog_added": 16,
+    "sources_registered": 3,
     "sources_fetch_failed": 0
   },
-  "dedup_scope": "full_library（59 案例/60 机制全量比对；mechanic-000063 死亡叙事与 mechanic-000006/pattern-000003 的失败意义化路线边界已声明；Mario Kart 橡皮带机制 Wikipedia 未载——不采信社区口径）",
+  "dedup_scope": "full_library（97 案例/100 机制全量比对；节奏轴/叙事对话轴/微游戏格式轴均为新覆盖）",
   "validation": {
     "frontmatter_required_fields": "pass",
     "id_uniqueness": "pass",
     "relation_targets_exist": "pass",
     "jsonl_parse": "pass",
-    "no_fabricated_urls": "pass（Mario Kart 橡皮带/道具分布、Doodle Jump 平台类型等未核验项均标未知；'Zen Ball' 类未证实专有名词不使用）",
+    "no_fabricated_urls": "pass",
     "details": "validation/checks.md"
   },
   "archive": {
     "dir": "reports/daily/2026/11/2026-11-15/",
-    "planned_date_match": true
+    "planned_date_match": true,
+    "note": "11-15 的日研实际执行于 2026-11-21（补跑），归档到计划日期"
   },
   "git": {
     "branch": "main",

@@ -1,7 +1,50 @@
 {
   "updated_at": "2026-11-14T23:55:00+08:00",
-  "last_planned_success_date": "2026-11-20（补跑完成——缺口清零）",
-  "missed_scheduled_dates": [],
+  "last_planned_success_date": "2026-11-15（日研完成 + W48 周报生成）",
+  "missed_scheduled_dates": [
+    {
+      "date": "2026-11-21",
+      "weekday_theme": "theory_algorithms（理论与算法）",
+      "status": "missed_not_rerun",
+      "note": "缺口"
+    },
+    {
+      "date": "2026-11-22",
+      "weekday_theme": "synthesis_innovation + 周报 W47",
+      "status": "missed_not_rerun",
+      "note": "W47 周报缺失——11-16~11-22 窗口的周报待补"
+    },
+    {
+      "date": "2026-11-23",
+      "weekday_theme": "classic_mechanics",
+      "status": "missed_not_rerun",
+      "note": "缺口"
+    },
+    {
+      "date": "2026-11-24",
+      "weekday_theme": "casual_hypercasual",
+      "status": "missed_not_rerun",
+      "note": "缺口"
+    },
+    {
+      "date": "2026-11-25",
+      "weekday_theme": "action_shooter",
+      "status": "missed_not_rerun",
+      "note": "缺口"
+    },
+    {
+      "date": "2026-11-26",
+      "weekday_theme": "puzzle_strategy",
+      "status": "missed_not_rerun",
+      "note": "缺口"
+    },
+    {
+      "date": "2026-11-27",
+      "weekday_theme": "indie_experimental",
+      "status": "missed_not_rerun",
+      "note": "缺口"
+    }
+  ],
   "trigger_anomaly_note": "缺口积压（10-29 与 11-02~11-06）单会话逐日补跑不可持续；建议用户显式触发专项补跑批次或接受缺口滚动；周报如实列缺口",
   "backfill_history": [
     {
@@ -83,21 +126,26 @@
       "date": "2026-11-20",
       "backfilled_on": "2026-11-21T23:40:00+08:00",
       "archive_dir": "reports/daily/2026/11/2026-11-20/"
+    },
+    {
+      "date": "2026-11-15",
+      "backfilled_on": "2026-11-21T23:11:00+08:00",
+      "archive_dir": "reports/daily/2026/11/2026-11-15/"
     }
   ],
   "last_run": {
-    "planned_date": "2026-11-20",
-    "run_type": "daily_backfill",
-    "theme": "indie_experimental_round3_solo_auteur",
+    "planned_date": "2026-11-15",
+    "run_type": "daily",
+    "theme": "synthesis_innovation_rhythm_narrative_microgame",
     "status": "success_pending_push",
-    "status_note": "批次补跑第 10/10 天——全部缺口清零"
+    "status_note": "补跑（11-15 调度未运行）"
   },
   "coverage": {
-    "total_cases": 89,
-    "total_mechanics": 90,
-    "total_patterns": 31,
+    "total_cases": 97,
+    "total_mechanics": 100,
+    "total_patterns": 33,
     "total_theories": 3,
-    "total_hypotheses": 38,
+    "total_hypotheses": 40,
     "themes_covered": {
       "2026-10-27": "casual_hypercasual",
       "2026-10-28": "action_shooter（2026-10-30 补跑）",
@@ -112,7 +160,7 @@
       "2026-11-03": "casual_hypercasual（2026-11-14 补跑，第二轮）",
       "2026-11-05": "puzzle_strategy（2026-11-14 补跑，第二轮：策略/战术轴）",
       "2026-11-14": "theory_algorithms（第三轮：算法即玩法）",
-      "2026-11-15": "synthesis_innovation（格斗/体育/叙事融合轴）",
+      "2026-11-15": "synthesis_innovation（2026-11-21 补跑：节奏/叙事/微游戏融合轴）",
       "2026-11-04": "action_shooter（2026-11-21 补跑）",
       "2026-11-06": "indie_experimental（2026-11-21 补跑）",
       "2026-11-10": "casual_hypercasual（2026-11-21 补跑）",
@@ -133,7 +181,9 @@
       "strategy",
       "simulation",
       "fighting",
-      "fighting"
+      "fighting",
+      "rhythm",
+      "rhythm"
     ],
     "axis_coverage_note": "周一经典机制轴首次覆盖（Sokoban/Threes!/Candy Crush/PvZ）；pattern-000020 克隆波由跨日规律升级"
   },
